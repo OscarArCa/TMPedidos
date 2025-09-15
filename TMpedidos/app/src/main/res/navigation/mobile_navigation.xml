@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/login">
+    <fragment
+        android:id="@+id/login"
+        android:name="com.oscar.tmpedidos.ui.Login"
+        android:label="fragment_login"
+        tools:layout="@layout/fragment_login" >
+        <action
+            android:id="@+id/action_login_to_clientes"
+            app:destination="@id/clientes" />
+    </fragment>
+    <fragment
+        android:id="@+id/clientes"
+        android:name="com.oscar.tmpedidos.ui.Clientes"
+        android:label="fragment_clientes"
+        tools:layout="@layout/fragment_clientes" >
+        <action
+            android:id="@+id/action_clientes_to_categorias"
+            app:destination="@id/categorias" />
+        <action
+            android:id="@+id/action_clientes_to_indicadores"
+            app:destination="@id/indicadores" />
+    </fragment>
+    <fragment
+        android:id="@+id/categorias"
+        android:name="com.oscar.tmpedidos.ui.Categorias"
+        android:label="fragment_categorias"
+        tools:layout="@layout/fragment_categorias" >
+        <action
+            android:id="@+id/action_categorias_to_productos"
+            app:destination="@id/productos" />
+        <action
+            android:id="@+id/action_categorias_to_carrito"
+            app:destination="@id/carrito" />
+        <action
+            android:id="@+id/action_categorias_to_historial_Pagos"
+            app:destination="@id/historial_Pagos" />
+    </fragment>
+    <fragment
+        android:id="@+id/productos"
+        android:name="com.oscar.tmpedidos.ui.Productos"
+        android:label="fragment_productos"
+        tools:layout="@layout/fragment_productos" >
+        <action
+            android:id="@+id/action_productos_to_detalleProducto"
+            app:destination="@id/detalleProducto" />
+        <action
+            android:id="@+id/action_productos_to_carrito"
+            app:destination="@id/carrito" />
+        <action
+            android:id="@+id/action_productos_to_historial_Pagos"
+            app:destination="@id/historial_Pagos" />
+    </fragment>
+    <fragment
+        android:id="@+id/detalleProducto"
+        android:name="com.oscar.tmpedidos.ui.DetalleProducto"
+        android:label="fragment_detalle_producto"
+        tools:layout="@layout/fragment_detalle_producto" >
+        <action
+            android:id="@+id/action_detalleProducto_to_carrito"
+            app:destination="@id/carrito" />
+        <action
+            android:id="@+id/action_detalleProducto_to_historial_Pagos"
+            app:destination="@id/historial_Pagos" />
+    </fragment>
+    <fragment
+        android:id="@+id/carrito"
+        android:name="com.oscar.tmpedidos.ui.Carrito"
+        android:label="fragment_carrito"
+        tools:layout="@layout/fragment_carrito" >
+        <action
+            android:id="@+id/action_carrito_to_historial_Pagos"
+            app:destination="@id/historial_Pagos" />
+    </fragment>
+    <fragment
+        android:id="@+id/indicadores"
+        android:name="com.oscar.tmpedidos.ui.Indicadores"
+        android:label="fragment_indicadores"
+        tools:layout="@layout/fragment_indicadores" >
+        <action
+            android:id="@+id/action_indicadores_to_clientes"
+            app:destination="@id/clientes" />
+    </fragment>
+    <fragment
+        android:id="@+id/historial_Pagos"
+        android:name="com.oscar.tmpedidos.ui.Historial_Pagos"
+        android:label="fragment_historial__pagos"
+        tools:layout="@layout/fragment_historial__pagos" >
+        <action
+            android:id="@+id/action_historial_Pagos_to_recibo"
+            app:destination="@id/recibo" />
+    </fragment>
+    <fragment
+        android:id="@+id/recibo"
+        android:name="com.oscar.tmpedidos.ui.Recibo"
+        android:label="fragment_recibo"
+        tools:layout="@layout/fragment_recibo" >
+        <action
+            android:id="@+id/action_recibo_to_categorias"
+            app:destination="@id/categorias" />
+        <action
+            android:id="@+id/action_recibo_to_productos"
+            app:destination="@id/productos" />
+        <action
+            android:id="@+id/action_recibo_to_carrito"
+            app:destination="@id/carrito" />
+    </fragment>
+</navigation>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="350dp"
+    android:layout_height="300dp"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/sh_bg_search"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="300dp"
+        android:layout_height="55dp"
+        android:text="Acción"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="@color/black"
+        android:gravity="center"/>
+
+    <Button
+        android:id="@+id/btnRealizarPedido"
+        android:layout_width="300dp"
+        android:layout_height="55dp"
+        android:background="@drawable/sh_bg_option_button"
+        android:text="Realizar pedido"
+        android:gravity="center"
+        android:layout_marginTop="8dp"/>
+
+    <Button
+        android:id="@+id/btnNoRealizarPedido"
+        android:layout_width="300dp"
+        android:layout_height="55dp"
+        android:background="@drawable/sh_bg_option_button"
+        android:text="No realizar pedido"
+        android:gravity="center"
+        android:layout_marginTop="8dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="16dp">
+
+
+        <Button
+            android:id="@+id/btnCancelar"
+            android:layout_width="150dp"
+            android:layout_height="55dp"
+            android:background="@drawable/sh_bg_button_red"
+            android:text="Cancelar"
+            android:layout_marginStart="16dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

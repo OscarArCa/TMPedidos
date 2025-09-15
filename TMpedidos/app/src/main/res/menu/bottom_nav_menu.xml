@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/categorias"
+        android:icon="@drawable/ic_dashboard_black_24dp"
+        android:title="Categorias" />
+
+    <item
+        android:id="@+id/carrito"
+        android:icon="@drawable/ic_carrito"
+        android:title="carrito" />
+
+    <item
+        android:id="@+id/clientes"
+        android:icon="@drawable/ic_cliente"
+        android:title="clientes" />
+
+    <item
+        android:id="@+id/historial_Pagos"
+        android:icon="@drawable/ic_historial"
+        android:title="historial de pagos" />
+
+
+</menu>

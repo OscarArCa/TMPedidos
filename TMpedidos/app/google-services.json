@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "173326548098",
+    "project_id": "tmpedidos",
+    "storage_bucket": "tmpedidos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:173326548098:android:f70d16fd05fcaf3ba5889b",
+        "android_client_info": {
+          "package_name": "com.oscar.tmpedidos"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "173326548098-asog962fojbti6ap55do1ifb846b6pu2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIdEt8tAVlOhc4oie9zuACRKwanvOopaQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "173326548098-asog962fojbti6ap55do1ifb846b6pu2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
